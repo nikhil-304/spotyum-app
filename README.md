@@ -8,7 +8,9 @@
 
 Share any food video or screenshot. Spotyum names the dish and opens your delivery app with it already searched, or shows you how to cook it.
 
-**[Download for Android](https://github.com/nikhil-304/spotyum-app/releases/latest/download/spotyum.apk)** · Free · Version 1.0.0 · 22 MB
+**[Download for Android](https://github.com/nikhil-304/spotyum-app/releases/latest/download/spotyum.apk)** · **[Website](https://spotyum.vercel.app)**
+
+Free · Version 1.0.0 · 22 MB
 
 Launching on Product Hunt. Google Play and the App Store come later.
 
@@ -108,6 +110,8 @@ To update, download the newest version and install it over the old one. Your sav
 - Basic technical details, such as your IP address, may be logged to keep the service safe.
 - Your saved dishes and recent finds stay on your phone. Deleting the app erases them.
 - We never sell your data.
+
+The full [privacy policy](https://spotyum.vercel.app/privacy.html) is on the website.
 
 ## Good to know
 
